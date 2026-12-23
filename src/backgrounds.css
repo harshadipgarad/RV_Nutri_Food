@@ -1,0 +1,30 @@
+/* Photo backgrounds from public/assets. Desktop first; mobile overrides are at the bottom. */
+
+/* Hero: fresh leaves */
+.hero{background:linear-gradient(90deg,#0b2116f2 0%,#0b2116cc 48%,#0b211666 100%),url('/assets/fresh-leaves.webp') center/cover no-repeat;color:#fff}
+.hero h1,.hero .lead{color:#fff}
+.hero .pic img{filter:drop-shadow(0 28px 30px #000a)}
+.hero .btn{border-color:#ffffffb3}
+.hero .btn.solid{background:var(--gold);border-color:var(--gold);color:#10291d}
+.hero .btn:hover{background:#fff;border-color:#fff;color:#10291d}
+
+/* Routine: spice market */
+#daily-ritual{background:linear-gradient(#0b2116d9,#0b2116d9),url('/assets/spice-market.webp') center 62%/cover no-repeat}
+
+/* Why us: turmeric */
+#why{background:linear-gradient(90deg,#fbf8f0f7 0%,#fbf8f0f0 75%,#fbf8f0a6 100%),url('/assets/turmeric.webp') center/cover no-repeat}
+
+/* Reviews (the section just before Letters): herbal pellets */
+main>section:has(+#letters){background:linear-gradient(#0b2116c7,#0b2116c7),url('/assets/herbal-pellets.webp') center/cover no-repeat;color:#fff}
+main>section:has(+#letters) h2,main>section:has(+#letters) p{color:#fff}
+
+/* Newsletter: capsules */
+#letters{background:linear-gradient(90deg,#f1e9d8f5 0%,#f1e9d8e6 60%,#f1e9d8c7 100%),url('/assets/capsules.webp') center/cover no-repeat}
+
+/* Mobile: content stacks, so the shading runs top to bottom */
+@media(max-width:760px){
+  .hero{background:linear-gradient(#0b211673 0%,#0b2116b3 45%,#0b2116f2 100%),url('/assets/fresh-leaves.webp') center/cover no-repeat}
+  .hero .pic{height:48svh;min-height:320px}
+  #why{background:linear-gradient(#fbf8f0f5 0%,#fbf8f0eb 55%,#fbf8f099 100%),url('/assets/turmeric.webp') 62% bottom/cover no-repeat;padding-bottom:140px}
+  #letters{background:linear-gradient(#f1e9d8f5,#f1e9d8e0),url('/assets/capsules.webp') center/cover no-repeat}
+}
